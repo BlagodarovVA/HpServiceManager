@@ -4,7 +4,7 @@ var rez = record.name.match(pattern);
 print('rez= '+rez);
 
 if (rez) {
-    var dSchedule = record.doAction("delete");
-    print('complete');
+    var rcDelete = record.doAction("delete");
+    print('complete, rc=' + rcDelete);
 }
 print('done');

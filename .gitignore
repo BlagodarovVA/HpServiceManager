@@ -1,0 +1,3 @@
+# Локальные настройки VS Code (рекомендации расширений — в .vscode/extensions.json)
+.vscode/*
+!.vscode/extensions.json
